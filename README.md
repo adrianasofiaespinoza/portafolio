@@ -1,20 +1,56 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Portfolio — Adriana Espinoza
 
-# Run and deploy your AI Studio app
+My personal portfolio: a single-page site that presents who I am, the web projects I've built, my skills and how to contact me.
 
-This contains everything you need to run your app locally.
+**Live site:** https://portafolio-phi-umber-76.vercel.app/
 
-View your app in AI Studio: https://ai.studio/apps/3c856086-7ff3-48a9-9039-09eeb307618e
+![Portfolio hero section](docs/screenshot.png)
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- One page with five sections: hero, about, featured works, skills and contact.
+- Featured works gallery with a screenshot, stack and link to the live demo of each project.
+- Scroll animations and parallax built with Motion.
+- Responsive layout with a mobile navigation menu.
+- SEO and link previews: meta tags, Open Graph image and static HTML content that search engines can read before JavaScript loads.
 
+## Tech stack
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- React 19 + TypeScript
+- Vite 6
+- Tailwind CSS 4
+- Motion (animations) and lucide-react (icons)
+- Deployed on Vercel
+
+## Run it locally
+
+Requirements: Node.js 20 or newer and npm.
+
+```bash
+git clone https://github.com/adrianasofiaespinoza/portafolio.git
+cd portafolio
+npm ci
+npm run dev        # http://localhost:3000
+```
+
+Other scripts:
+
+```bash
+npm run lint       # type-check with tsc
+npm run build      # production build in dist/
+npm run preview    # serve the production build locally
+```
+
+## Project structure
+
+```
+index.html              SEO meta tags and static fallback content
+public/                 favicon and Open Graph preview image
+src/App.tsx             page layout and section order
+src/components/         one component per section, plus animation helpers
+src/assets/images/      project screenshots and avatars
+```
+
+## What I learned
+
+[COMPLETAR]
