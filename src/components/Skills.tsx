@@ -19,6 +19,8 @@ const SKILL_CATEGORIES = [
     title: "BACKEND",
     items: [
       "Python",
+      "C",
+      "C++",
       "FastAPI",
       "Flask",
       "Node.js",
