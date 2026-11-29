@@ -51,6 +51,3 @@ src/components/         one component per section, plus animation helpers
 src/assets/images/      project screenshots and avatars
 ```
 
-## What I learned
-
-[COMPLETAR]
