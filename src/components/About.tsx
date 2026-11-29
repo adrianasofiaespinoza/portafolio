@@ -32,7 +32,7 @@ export default function About() {
               </h2>
               <div className="font-mono text-xs sm:text-sm uppercase tracking-[0.25em] text-neutral-500 mt-3 mb-8 flex items-center gap-2">
                 <span className="h-1.5 w-1.5 rounded-full bg-neutral-400" />
-                Web Developer
+                Full-stack developer with an interest in AI
               </div>
               <p className="font-display font-light text-2xl sm:text-3xl md:text-4xl tracking-tight text-[#1a1a1c] leading-snug">
                 Creating digital experiences with clarity, and purpose.
@@ -48,7 +48,7 @@ export default function About() {
               </Reveal>
               <Reveal yOffset={30} delay={0.2} duration={0.9}>
                 <p className="font-sans text-[#4b5563] text-base md:text-lg leading-relaxed font-light">
-                  Currently, I focus on building modern web applications while expanding my knowledge in AI and machine learning. I value simplicity, performance, and creating products that make a real impact.
+                  I'm a Computer Science student at Yachay Tech University. I build web applications end to end, from React interfaces to FastAPI backends and PostgreSQL databases, and I use AI to explore how intelligent systems can be evaluated and put to work.
                 </p>
               </Reveal>
             </div>

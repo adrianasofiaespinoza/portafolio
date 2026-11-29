@@ -73,7 +73,7 @@ export default function Hero() {
             transition={{ duration: 1.3, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
             className="font-sans text-[#8e8e91] text-base md:text-lg lg:text-xl font-light leading-relaxed max-w-2xl"
           >
-            Software engineer specializing in building exceptional digital products. Focused on performance, design, and user experience.
+            Full-stack developer with an interest in AI. I build web applications end to end, from React interfaces to FastAPI backends and PostgreSQL databases.
           </motion.p>
 
           {/* 4. Elegant Clean Buttons */}
