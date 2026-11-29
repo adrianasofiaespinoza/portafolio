@@ -30,9 +30,46 @@
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://portafolio-phi-umber-76.vercel.app/" />
+
+    <!-- Keeps the first paint dark and readable before React loads -->
+    <style>
+      body { margin: 0; background: #0a0a0b; color: #f4f4f5; }
+      #static-content { min-height: 100vh; box-sizing: border-box; padding: 6rem 8%; font-family: system-ui, sans-serif; font-weight: 300; color: #8e8e91; }
+      #static-content header { min-height: calc(100vh - 6rem); }
+      #static-content h1 { font-size: clamp(2.5rem, 7vw, 6rem); font-weight: 300; line-height: 1.05; color: #f4f4f5; margin: 4rem 0 2rem; max-width: 14ch; }
+      #static-content h2 { color: #f4f4f5; font-weight: 400; margin-top: 4rem; }
+      #static-content a { color: #c2a781; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Static content for search engines and link previews. React replaces it on load.
+           Keep it in sync with the components in src/components/. -->
+      <main id="static-content">
+        <header>
+          <h1>I craft digital experiences that inspire.</h1>
+          <p>Full-stack developer with an interest in AI. I build web applications end to end, from React interfaces to FastAPI backends and PostgreSQL databases.</p>
+        </header>
+        <h2>Adriana Espinoza</h2>
+        <p>Full-stack developer with an interest in AI</p>
+        <h2>Featured Works</h2>
+        <ul>
+          <li><a href="https://cafe-zular.vercel.app/">Coff-ee</a> — Restaurant Landing Page. Landing page for a coffee shop with menu, specialties, reviews and reservations via WhatsApp.</li>
+          <li><a href="https://coff-ee-v2.vercel.app/">Coff-ee v2</a> — Restaurant Landing Page. Redesign of the Coff-ee landing page with updated visual identity, improved layout and enhanced user experience.</li>
+          <li><a href="https://stronggait.com/">Strong Gait</a> — Health Services Website. Professional website for a home physiotherapy service covering all of Quito, with appointment scheduling and service listings.</li>
+          <li><a href="https://new-smoky-omega.vercel.app/">NEW</a> — Fashion E-Commerce. Elegant fashion e-commerce store with collections, product catalog, cart and user account management.</li>
+          <li><a href="https://gym-ignacio.vercel.app/">Gym Ignacio</a> — Fitness Landing Page. Premium fitness center landing page showcasing classes, multiple locations and membership pricing.</li>
+        </ul>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:adrianasofiaespinoza23@gmail.com">adrianasofiaespinoza23@gmail.com</a></li>
+          <li><a href="https://github.com/adrianasofiaespinoza">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/adriana--espinoza/">LinkedIn</a></li>
+          <li><a href="https://wa.me/593963538478?text=Hola%20Adriana%2C%20me%20gustar%C3%ADa%20hablar%20sobre%20un%20proyecto.">WhatsApp</a></li>
+        </ul>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
