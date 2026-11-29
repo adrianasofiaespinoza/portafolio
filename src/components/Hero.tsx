@@ -55,8 +55,8 @@ export default function Hero() {
           {/* 2. Massive Editorial Heading */}
           <div className="space-y-0 pt-6">
             <motion.h1
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={{ y: 40 }}
+              animate={{ y: 0 }}
               transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
               className="font-sans font-light text-5xl sm:text-7xl md:text-8xl lg:text-[6.8rem] xl:text-[7.6rem] leading-[1.05] tracking-tight bg-clip-text text-transparent bg-gradient-to-b from-white via-[#f0e6d6] to-[#af9675]"
             >
@@ -68,8 +68,8 @@ export default function Hero() {
 
           {/* 3. Sub-text perfectly formatted */}
           <motion.p
-            initial={{ opacity: 0, y: 25 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ y: 25 }}
+            animate={{ y: 0 }}
             transition={{ duration: 1.3, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
             className="font-sans text-[#8e8e91] text-base md:text-lg lg:text-xl font-light leading-relaxed max-w-2xl"
           >
