@@ -4,16 +4,14 @@ import { Github, Linkedin, Mail, MessageCircle } from "lucide-react";
 import contactImage from "../assets/images/avatar2.png";
 
 const EMAIL = "adrianasofiaespinoza23@gmail.com";
+const WHATSAPP_URL =
+  "https://wa.me/593963538478?text=Hola%20Adriana%2C%20me%20gustar%C3%ADa%20hablar%20sobre%20un%20proyecto.";
 
 const CONTACT_LINKS = [
   { label: "Email", href: `mailto:${EMAIL}`, icon: Mail },
   { label: "GitHub", href: "https://github.com/adrianasofiaespinoza", icon: Github },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/adriana--espinoza/", icon: Linkedin },
-  {
-    label: "WhatsApp",
-    href: "https://wa.me/593963538478?text=Hola%20Adriana%2C%20me%20gustar%C3%ADa%20hablar%20sobre%20un%20proyecto.",
-    icon: MessageCircle,
-  },
+  { label: "WhatsApp", href: WHATSAPP_URL, icon: MessageCircle },
 ];
 
 export default function Contact() {
@@ -59,23 +57,19 @@ export default function Contact() {
             {/* Elegant Pill Button as seen in reference image */}
             <a
               id="contact-button"
-              href={`mailto:${EMAIL}`}
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-3 font-sans text-sm font-medium text-neutral-900 bg-[#f5f1eb] hover:bg-[#eadecc] px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-[1.02] shadow-[0_10px_30px_rgba(0,0,0,0.15)] group cursor-pointer"
             >
-              Email me
+              Start a conversation
               <svg className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <line x1="7" y1="17" x2="17" y2="7" />
                 <polyline points="7 7 17 7 17 17" />
               </svg>
             </a>
 
-            {/* Email shown as text, plus secondary channels */}
-            <a
-              href={`mailto:${EMAIL}`}
-              className="mt-6 font-mono text-xs md:text-sm text-[#8e8e91] hover:text-white transition-colors duration-300 break-all"
-            >
-              {EMAIL}
-            </a>
+            {/* Secondary contact channels */}
             <ul className="mt-6 flex flex-wrap gap-3">
               {CONTACT_LINKS.map(({ label, href, icon: Icon }) => (
                 <li key={label}>
