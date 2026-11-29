@@ -1,6 +1,20 @@
 import React from "react";
 import { motion } from "motion/react";
+import { Github, Linkedin, Mail, MessageCircle } from "lucide-react";
 import contactImage from "../assets/images/avatar2.png";
+
+const EMAIL = "adrianasofiaespinoza23@gmail.com";
+
+const CONTACT_LINKS = [
+  { label: "Email", href: `mailto:${EMAIL}`, icon: Mail },
+  { label: "GitHub", href: "https://github.com/adrianasofiaespinoza", icon: Github },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/adriana--espinoza/", icon: Linkedin },
+  {
+    label: "WhatsApp",
+    href: "https://wa.me/593963538478?text=Hola%20Adriana%2C%20me%20gustar%C3%ADa%20hablar%20sobre%20un%20proyecto.",
+    icon: MessageCircle,
+  },
+];
 
 export default function Contact() {
   return (
@@ -45,17 +59,37 @@ export default function Contact() {
             {/* Elegant Pill Button as seen in reference image */}
             <a
               id="contact-button"
-              href="https://wa.me/593963538478?text=Hola%20Adriana%2C%20me%20gustar%C3%ADa%20hablar%20sobre%20un%20proyecto."
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`mailto:${EMAIL}`}
               className="inline-flex items-center gap-3 font-sans text-sm font-medium text-neutral-900 bg-[#f5f1eb] hover:bg-[#eadecc] px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-[1.02] shadow-[0_10px_30px_rgba(0,0,0,0.15)] group cursor-pointer"
             >
-              Start a conversation
+              Email me
               <svg className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <line x1="7" y1="17" x2="17" y2="7" />
                 <polyline points="7 7 17 7 17 17" />
               </svg>
             </a>
+
+            {/* Email shown as text, plus secondary channels */}
+            <a
+              href={`mailto:${EMAIL}`}
+              className="mt-6 font-mono text-xs md:text-sm text-[#8e8e91] hover:text-white transition-colors duration-300 break-all"
+            >
+              {EMAIL}
+            </a>
+            <ul className="mt-6 flex flex-wrap gap-3">
+              {CONTACT_LINKS.map(({ label, href, icon: Icon }) => (
+                <li key={label}>
+                  <a
+                    href={href}
+                    {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#2a2a2b] text-xs font-light text-[#8e8e91] hover:text-white hover:border-neutral-500 transition-all duration-300"
+                  >
+                    <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </motion.div>
         </div>
 
