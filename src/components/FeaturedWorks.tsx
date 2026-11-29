@@ -13,21 +13,21 @@ const PREMIUM_PROJECTS: Project[] = [
     id: "coffeeee",
     title: "Coff-ee",
     category: "Restaurant Landing Page",
-    client: "Coff-ee",
+    client: "Personal project",
     year: "2026",
     image: coffeeeImg,
-    tech: ["React", "JavaScript", "TypeScript", "Git", "HTML"],
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     link: "https://cafe-zular.vercel.app/",
-    description: "Landing page for a coffee shop with menu, specialties, reviews and online reservation system."
+    description: "Landing page for a coffee shop with menu, specialties, reviews and reservations via WhatsApp."
   },
   {
     id: "coffeeeev2",
     title: "Coff-ee v2",
     category: "Restaurant Landing Page",
-    client: "Coff-ee",
+    client: "Personal project",
     year: "2026",
     image: coffeeeV2Img,
-    tech: ["React", "JavaScript", "TypeScript", "Git", "HTML"],
+    tech: ["Next.js", "React", "JavaScript"],
     link: "https://coff-ee-v2.vercel.app/",
     description: "Redesign of the Coff-ee landing page with updated visual identity, improved layout and enhanced user experience."
   },
@@ -38,7 +38,7 @@ const PREMIUM_PROJECTS: Project[] = [
     client: "Strong Gait",
     year: "2026",
     image: strongGaitImg,
-    tech: ["React", "Tailwind CSS", "JavaScript"],
+    tech: ["HTML", "Tailwind CSS", "JavaScript"],
     link: "https://stronggait.com/",
     description: "Professional website for a home physiotherapy service covering all of Quito, with appointment scheduling and service listings."
   },
@@ -46,7 +46,7 @@ const PREMIUM_PROJECTS: Project[] = [
     id: "new",
     title: "NEW",
     category: "Fashion E-Commerce",
-    client: "NEW Store",
+    client: "Personal project",
     year: "2026",
     image: newImg,
     tech: ["Next.js", "React", "TypeScript", "Zustand", "Firebase"],
@@ -57,10 +57,10 @@ const PREMIUM_PROJECTS: Project[] = [
     id: "gymignacio",
     title: "Gym Ignacio",
     category: "Fitness Landing Page",
-    client: "Gym Ignacio",
+    client: "Personal project",
     year: "2026",
     image: gymIgnacioImg,
-    tech: ["Next.js", "React", "TypeScript", "JavaScript"],
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     link: "https://gym-ignacio.vercel.app/",
     description: "Premium fitness center landing page showcasing classes, multiple locations and membership pricing."
   }

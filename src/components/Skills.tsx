@@ -9,37 +9,44 @@ const SKILL_CATEGORIES = [
     items: [
       "React",
       "Next.js",
+      "Vite",
       "TypeScript",
-      "Tailwind CSS",
-      "Framer Motion",
-      "Three.js"
+      "JavaScript",
+      "Tailwind CSS"
     ]
   },
   {
     title: "BACKEND",
     items: [
-      "Node.js",
       "Python",
+      "FastAPI",
+      "Flask",
+      "Node.js",
+      "SQLAlchemy",
+      "REST APIs",
+      "JWT authentication"
+    ]
+  },
+  {
+    title: "DATA & AI",
+    items: [
+      "SQL",
       "PostgreSQL",
-      "REST APIs"
+      "Pandas",
+      "NumPy",
+      "AI agents",
+      "AI model integration"
     ]
   },
   {
     title: "TOOLS & DEVOPS",
     items: [
       "Git",
+      "GitHub Actions",
       "Docker",
-      "AWS",
-      "Vercel",
-      "Figma"
-    ]
-  },
-  {
-    title: "DESIGN",
-    items: [
-      "UI/UX Design",
-      "Design Systems",
-      "Prototyping"
+      "Caddy",
+      "Linux",
+      "pytest"
     ]
   }
 ];
@@ -71,7 +78,7 @@ export default function Skills() {
           <div className="mt-10 sm:mt-12 md:mt-14">
             <Reveal yOffset={30} delay={0.15} duration={1}>
               <p className="font-sans text-[#7c7569] text-base md:text-lg leading-relaxed font-light max-w-2xl">
-                A curated toolkit refined over years of building production applications at scale.
+                The languages, frameworks and tools I work with.
               </p>
             </Reveal>
           </div>
