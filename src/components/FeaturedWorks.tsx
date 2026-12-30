@@ -8,7 +8,7 @@ import strongGaitImg from "../assets/images/Strong-gait.png";
 import newImg from "../assets/images/New.png";
 import gymIgnacioImg from "../assets/images/Gym-Ignacio.png";
 import physioCareImg from "../assets/images/physiocare.png";
-import askStoreImg from "../assets/images/ask-your-store-data.png";
+import retailInsightsImg from "../assets/images/retail-insights-agent.png";
 import bananaImg from "../assets/images/banana-quality-classifier.png";
 
 const PREMIUM_PROJECTS: Project[] = [
@@ -24,14 +24,14 @@ const PREMIUM_PROJECTS: Project[] = [
     description: "Management system for physiotherapy clinics: patients, staff, treatment plans with automatic appointment scheduling, therapy sessions and billing, backed by a Flask REST API."
   },
   {
-    id: "askyourstoredata",
-    title: "Ask Your Store Data",
+    id: "retailinsightsagent",
+    title: "Retail Insights Agent",
     category: "AI Agent · Text-to-SQL & RAG",
     client: "AI Agents course",
     year: "2026",
-    image: askStoreImg,
+    image: retailInsightsImg,
     tech: ["Python", "LangGraph", "LangChain", "Ollama"],
-    link: "https://github.com/adrianasofiaespinoza/ask-your-store-data",
+    link: "https://github.com/adrianasofiaespinoza/retail-insights-agent",
     description: "AI agent that answers business questions in English or Spanish about a retail dataset: it writes and runs SQL, explains terms with RAG and builds reports, using local LLMs with LangGraph. Team project."
   },
   {
