@@ -9,6 +9,7 @@ import newImg from "../assets/images/New.png";
 import gymIgnacioImg from "../assets/images/Gym-Ignacio.png";
 import physioCareImg from "../assets/images/physiocare.png";
 import askStoreImg from "../assets/images/ask-your-store-data.png";
+import bananaImg from "../assets/images/banana-quality-classifier.png";
 
 const PREMIUM_PROJECTS: Project[] = [
   {
@@ -32,6 +33,17 @@ const PREMIUM_PROJECTS: Project[] = [
     tech: ["Python", "LangGraph", "LangChain", "Ollama"],
     link: "https://github.com/adrianasofiaespinoza/ask-your-store-data",
     description: "AI agent that answers business questions in English or Spanish about a retail dataset: it writes and runs SQL, explains terms with RAG and builds reports, using local LLMs with LangGraph. Team project."
+  },
+  {
+    id: "bananaquality",
+    title: "Banana Quality Classifier",
+    category: "Machine Learning · Classification",
+    client: "Class project",
+    year: "2026",
+    image: bananaImg,
+    tech: ["Python", "scikit-learn", "pandas", "Streamlit"],
+    link: "https://banana-quality-classifier.streamlit.app/",
+    description: "Predicts the quality class of a banana tier from its color and size with k-NN and Random Forest (87.2% test accuracy), with an interactive Streamlit app to try the model."
   },
   {
     id: "coffeeee",
