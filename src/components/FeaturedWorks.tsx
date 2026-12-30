@@ -9,6 +9,7 @@ import newImg from "../assets/images/New.png";
 import gymIgnacioImg from "../assets/images/Gym-Ignacio.png";
 import safePlacesImg from "../assets/images/safe-places.png";
 import physioCareImg from "../assets/images/physiocare.png";
+import askStoreImg from "../assets/images/ask-your-store-data.png";
 
 const PREMIUM_PROJECTS: Project[] = [
   {
@@ -32,6 +33,17 @@ const PREMIUM_PROJECTS: Project[] = [
     tech: ["React", "TypeScript", "Flask", "SQLAlchemy"],
     link: "https://physiocare-hk8u.onrender.com",
     description: "Management system for physiotherapy clinics: patients, staff, treatment plans with automatic appointment scheduling, therapy sessions and billing, backed by a Flask REST API."
+  },
+  {
+    id: "askyourstoredata",
+    title: "Ask Your Store Data",
+    category: "AI Agent · Text-to-SQL & RAG",
+    client: "AI Agents course",
+    year: "2026",
+    image: askStoreImg,
+    tech: ["Python", "LangGraph", "LangChain", "Ollama"],
+    link: "https://github.com/adrianasofiaespinoza/ask-your-store-data",
+    description: "AI agent that answers business questions in English or Spanish about a retail dataset: it writes and runs SQL, explains terms with RAG and builds reports, using local LLMs with LangGraph. Team project."
   },
   {
     id: "coffeeee",
