@@ -7,22 +7,10 @@ import coffeeeV2Img from "../assets/images/coff-ee-v2.png";
 import strongGaitImg from "../assets/images/Strong-gait.png";
 import newImg from "../assets/images/New.png";
 import gymIgnacioImg from "../assets/images/Gym-Ignacio.png";
-import safePlacesImg from "../assets/images/safe-places.png";
 import physioCareImg from "../assets/images/physiocare.png";
 import askStoreImg from "../assets/images/ask-your-store-data.png";
 
 const PREMIUM_PROJECTS: Project[] = [
-  {
-    id: "safeplaces",
-    title: "SAFE-PLACES",
-    category: "AI · Urban Safety Map",
-    client: "Hackathon · 3rd place",
-    year: "2025",
-    image: safePlacesImg,
-    tech: ["Python", "scikit-learn", "Flask", "Folium"],
-    link: "https://adrianasofiaespinoza.github.io/SAFE-PLACES/",
-    description: "Map that groups community survey responses into safe, moderate and risk zones with K-Means. 3rd place at the Samsung Innovation Campus Hackathon 2025, built in a team of five."
-  },
   {
     id: "physiocare",
     title: "PhysioCare",
